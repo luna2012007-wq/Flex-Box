@@ -20,7 +20,7 @@ header a{
     padding: 8px;
 }
 header a:hover{
-    background-color: #4b4241;
+    color: #4b4241;
     border-radius: 8px;
 }
 #search{
@@ -63,14 +63,10 @@ header a:hover{
     padding: 30px;
 }
 .products .card{
-    background-color: #635857;
+    background-color: #392e1d;
     border-radius: 14px;
     width: 350px;
     padding: 25px;
-    /* display: flex;
-    justify-content:space-between;
-    align-items: center; */
-    
 }
 .products .card img{
     border-radius: 14px;
